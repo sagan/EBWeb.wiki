@@ -14,7 +14,7 @@ To run the EBWeb docker image, you need to mount the follow volumns:
 E.g.:
 
 ```
-docker run -d --name ebweb-oss --restart=unless-stopped \
+docker run -d --name ebweb --restart=unless-stopped \
  -v /root/ebweb/data-dicts:/usr/src/app/data-dicts \
  -v /root/ebweb/config.js:/usr/src/app/config.js \
  -p 0.0.0.0:3000:3000 \
